@@ -1,0 +1,67 @@
+{
+  "name": "해마다 만다라트",
+  "short_name": "만다라트",
+  "description": "해마다 이어 쓰는 9×9 만다라트: 목표, 계획, 연말 반성 후기",
+  "lang": "ko",
+  "id": "/mandalart/",
+  "start_url": "/mandalart/",
+  "scope": "/mandalart/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2763",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "이번 주 계획 쓰기",
+      "url": "/mandalart/#plan",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "만다라트 판",
+      "url": "/mandalart/#board",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "돌아보기 쓰기",
+      "url": "/mandalart/#review",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
